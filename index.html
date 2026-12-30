@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solace Tidy — Mindful Cleaning &amp; Organizing Sanctuary</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sanctuary-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">🌿</div>
+        <div>
+          <h1>Solace Tidy</h1>
+          <span>Mindful Cleaning &amp; Organizing for Stress Relief</span>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <!-- Ambient Soundscape Pills -->
+        <div class="ambience-group" role="group" aria-label="Ambient Soundscape">
+          <button class="amb-btn active" data-amb="off">Silent</button>
+          <button class="amb-btn" data-amb="rain">🌧 Rain</button>
+          <button class="amb-btn" data-amb="breeze">🍃 Breeze</button>
+        </div>
+
+        <!-- Breathing Pacer Toggle -->
+        <button class="breath-pill" id="breath-toggle-btn" title="Toggle gentle 4-6 slow breathing guide">
+          <span class="breath-orb" id="breath-orb"></span>
+          <span id="breath-label">Breath Pacer</span>
+        </button>
+
+        <!-- Mode Switcher: Sanctuary vs Science -->
+        <button class="nav-pill" id="science-toggle-btn">📚 The Science</button>
+
+        <button class="mute-btn" id="mute-btn" title="Mute / Unmute tactile sounds" aria-label="Toggle sound">🔊</button>
+      </div>
+    </header>
+
+    <!-- VIEW 1: SANCTUARY GAME -->
+    <main id="sanctuary-view" class="sanctuary-main">
+      <!-- Left Rail: Mood Check-In + 5 Rooms -->
+      <aside class="left-rail">
+        <section class="calm-card mood-card">
+          <div class="card-kicker">GENTLE CHECK-IN</div>
+          <h2 id="mood-question">How tense do you feel right now?</h2>
+          <div class="mood-scale" id="mood-scale">
+            <button class="mood-btn" data-mood="5" title="Very tense">😣<span>Tense</span></button>
+            <button class="mood-btn" data-mood="4" title="Restless">😟<span>Uneasy</span></button>
+            <button class="mood-btn" data-mood="3" title="Neutral">😐<span>Okay</span></button>
+            <button class="mood-btn" data-mood="2" title="Relaxing">🙂<span>Calm</span></button>
+            <button class="mood-btn" data-mood="1" title="Peaceful">😌<span>At Ease</span></button>
+          </div>
+          <p class="mood-note" id="mood-note">No timers, no scores, no mistakes — move at your own pace.</p>
+        </section>
+
+        <section class="calm-card rooms-card">
+          <div class="rooms-card-header">
+            <span class="card-kicker">FIVE RESTORATIVE SPACES</span>
+            <span class="rooms-count" id="rooms-completed-count">0 / 5</span>
+          </div>
+          <div class="room-nav-list" id="room-nav-list"></div>
+        </section>
+      </aside>
+
+      <!-- Center: Active Cleaning & Organizing Room -->
+      <section class="stage-column">
+        <div class="stage-header">
+          <div class="stage-title-group">
+            <div class="theory-chip" id="room-theory-tag">Visual Clutter Relief · McMains &amp; Kastner (2011)</div>
+            <h2 id="room-title">Sunlit Study Desk</h2>
+            <p class="mindful-cue" id="room-mindful-cue"></p>
+          </div>
+
+          <div class="stage-right-meta">
+            <div class="calm-meter-wrap">
+              <div class="calm-meter-top">
+                <span>Space Serenity</span>
+                <strong id="room-progress-pct">0%</strong>
+              </div>
+              <div class="calm-meter-track">
+                <div class="calm-meter-fill" id="room-progress-fill" style="width: 0%"></div>
+              </div>
+            </div>
+            <button class="btn-soft" id="room-reset-btn">↺ Reset Space</button>
+          </div>
+        </div>
+
+        <!-- Room Interactive Mount -->
+        <div class="room-frame" id="room-mount"></div>
+
+        <!-- Gentle Completion Banner -->
+        <div class="complete-banner hidden" id="complete-banner">
+          <div class="complete-text">
+            <strong>✨ Space Restored.</strong>
+            <span id="complete-reflection">Take one slow breath and notice the visual calm. You can stay here or move to the next space whenever you're ready.</span>
+          </div>
+          <button class="btn-primary-sage" id="next-room-btn">Next Space →</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- VIEW 2: PEER-REVIEWED SCIENCE LIBRARY -->
+    <section id="science-view" class="science-main hidden">
+      <div class="science-hero">
+        <div>
+          <div class="card-kicker">EVIDENCE-BASED DESIGN</div>
+          <h2>Why Cleaning &amp; Organizing Relieve Stress</h2>
+          <p>Solace Tidy translates peer-reviewed neuroscience and psychology studies into five unhurried, sensory micro-rituals designed to lower cognitive load and restore perceived control.</p>
+        </div>
+        <button class="btn-primary-sage" id="back-to-sanctuary-btn">← Return to Sanctuary</button>
+      </div>
+      <div class="science-grid" id="science-grid"></div>
+    </section>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

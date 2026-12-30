@@ -1,0 +1,10 @@
+{
+  "name": "solace-tidy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A science-backed mindful cleaning and organizing sanctuary for stress relief",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
