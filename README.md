@@ -17,8 +17,8 @@ Play directly in your browser (no installation needed):
    Sort tinted glass apothecary bottles into a seamless chromatic gradient and align linen-bound books by height to restore perceived control through predictable order.
 4. **🍁 Zen Moss Courtyard** — *Kaplan (1995, Journal of Environmental Psychology — Attention Restoration Theory)*
    Sweep fallen autumn leaves and rake endless embossed 4-prong sand ripples around mossy stones for effortless *Soft Fascination*.
-5. **🍵 Cozy Cedar Drawer** — *Saxbe & Repetti (2010, Personality and Social Psychology Bulletin)*
-   Pack tea tins, spice jars, and folded linens cleanly into a 6×4 cedar bento grid with zero gaps for restful home closure.
+5. **🪟 Misty Window & Tea Nook** — *Ulrich (1984, Science) & Saxbe & Repetti (2010, Personality and Social Psychology Bulletin)*
+   Effortlessly wipe misty condensation off foggy window glass to uncover a golden-hour nature vista, then tap tilted windowsill items upright for instant calm with zero puzzle friction.
 
 ## Sensory & Nervous-System Features
 

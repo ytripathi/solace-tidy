@@ -10,7 +10,7 @@ import { DeskRoom } from './room-desk.js';
 import { SinkRoom } from './room-sink.js';
 import { ShelfRoom } from './room-shelf.js';
 import { GardenRoom } from './room-garden.js';
-import { DrawerRoom } from './room-drawer.js';
+import { WindowRoom } from './room-window.js';
 
 const STORAGE_KEY = 'solace_tidy_progress_v1';
 
@@ -19,7 +19,7 @@ const ROOM_CLASSES = {
   sink: SinkRoom,
   shelf: ShelfRoom,
   garden: GardenRoom,
-  drawer: DrawerRoom,
+  window: WindowRoom,
 };
 
 const state = {
